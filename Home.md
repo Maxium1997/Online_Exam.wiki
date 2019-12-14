@@ -1,4 +1,4 @@
-Welcome to the ALCPT wiki!
+## Welcome to the ALCPT wiki!
 
 * This is a place where we try to build some interesting stuff about a web system for ALCPT.
 * Hope you can use this system to improve your ability of Ｅnglish.
