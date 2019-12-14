@@ -1,0 +1,42 @@
+* `account/login`：登入 `login`
+* `account/logout`：登出 `logout`
+
+## 主頁面
+* `/^$/`：主頁面 **`Homepage`** 
+
+***
+
+## 系統管理員功能
+### 使用者管理
+* `/user/list`：使用者列表 `user_list`
+### 單位管理
+* `/user/unit_list`：單位列表 `unit_list`
+* `/user/unit_list/create`：新增列表 `unit_create`
+
+***
+
+## 考試管理員功能
+### 考試管理
+* `/exam`：考試列表 `exam_list`
+### 考卷管理
+* `/exam/testpaper_list`：考卷列表 `testpaper_list`
+### 受測者群組管理
+* `/exam/testee_group`：受測者群組列表 `testee_group_list`
+
+### 題庫管理員功能
+* `/question`：顯示審核過的題目 `tbmanager_question_list`
+* `/question/review`：審核題目列表
+* `/question/(?P<question_id>[0-9]+)/pass`：審核題目通過 `question_pass`
+* `/question/(?P<question_id>[0-9]+)/reject`：審核題目未通過 `question_reject`
+* `/question/(?P<question_id>[0-9]+)/edit`：編輯題目 `question_edit`
+
+### 題庫操作員功能
+* `/operator`：顯示尚未審核題目 `tboperator_question_list`
+* `/operator/submit`：尚未審核題目交給題庫管理員 `question_submit`
+
+***
+
+## 受測者功能
+### 平時練習
+* `/testee`：受測者主頁，會顯示自我成績 `testee_exam_score`
+* `/tester/practice/(?P<practice_type>(listening|reading))`：受測者選擇練習閱讀或是聽力 `testee_practice_selected`
