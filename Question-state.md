@@ -1,5 +1,12 @@
-題目共有六種狀態：saved/passed/rejected/pending/fault/handled, 暫存/審核通過/審核不通過/等待審核/回報錯誤/已處理，說明如下：
-
+題目共有六種**狀態** `state`：<br>
+**saved** 暫存<br>
+**passed** 審核通過<br>
+**rejected** 審核未通過<br>
+**pending** 等待<br>
+**fault** 回報錯誤<br>
+**handled** 錯誤，已處理
+***
+說明如下：
 * saved（暫存）：所有新增題目，狀態均為 saved。當題目被送出給題庫管理員審核時，其狀態改為 pending
 * pending（等待審核）：所有等待題庫管理員審核的題目，狀態均為 pending。如審核通過，狀態改為 passed；如未通過，狀態為 rejected。管理員可填寫原因，rejected 題目將退回給原建立者進行修改
 * passed（審核通過）：管理員審核通過之題目狀態為 passed，成為題庫中的正式題目
