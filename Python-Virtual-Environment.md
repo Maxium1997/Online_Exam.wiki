@@ -5,6 +5,8 @@ It isolates the interdependence of the different projects in development.
 Each project can have its own version of Python and individual required packages, even if they run on the same machine without affecting.
 And **`virtualenv`** is the one of the packages in common use.
 
+***
+
 # Install & Setup
 **`install virtualenv`** -> **`build environment`** -> **`activate & install packages`** -> **`deactivate`**
 
@@ -50,6 +52,8 @@ pyEnv$
 > (Windows)<br>
 (Django-1.11.17) C:\pyEnv> deactivate<br>
 C:\pyEnv>
+
+***
 
 # Conclusion
 Virtual Environment can install and run the required packages independently, which can avoid the situation that different projects affect each other due to the necessary of different versions of the environment. This is important to user also useful. However, **`virtualenv`** is one of the many suites that can be used to create virtual environment in Python. Very useful, and it is also usually be used to create by user.
