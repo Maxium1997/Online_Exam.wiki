@@ -23,14 +23,18 @@
 ### 受測者群組管理
 * `/exam/testee_group`：受測者群組列表 `testee_group_list`
 
-### 題庫管理員功能
+***
+
+## 題庫管理員功能
 * `/question`：顯示審核過的題目 `tbmanager_question_list`
 * `/question/review`：審核題目列表
 * `/question/(?P<question_id>[0-9]+)/pass`：審核題目通過 `question_pass`
 * `/question/(?P<question_id>[0-9]+)/reject`：審核題目未通過 `question_reject`
 * `/question/(?P<question_id>[0-9]+)/edit`：編輯題目 `question_edit`
 
-### 題庫操作員功能
+***
+
+## 題庫操作員功能
 * `/operator`：顯示尚未審核題目 `tboperator_question_list`
 * `/operator/submit/(?P<question_id>)`：將尚未審核題目提交給題庫管理員 `question_submit`
 * `/operator/(?P<kind>(listening|reading))/question_create`：輸入聽力試題、閱讀試題 `question_create`
