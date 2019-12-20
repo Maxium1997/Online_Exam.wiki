@@ -16,7 +16,7 @@ But first, advice to upgrade your version of pip, then you can enter the command
 Now, you can see what you installed by pip, including package name and its version. The command is:<br>
 **$ pip3 list**<br><br>
 
-Then, we can start to install the **`virtualenv`** package.
+Then, we can start to install the **`virtualenv`** package.<br>
 **$ pip3 install virtualenv**<br><br>
 
 When you see the hint sentence such like **'Successfully installed virtualenv-16.7.7'** that means you had done.
