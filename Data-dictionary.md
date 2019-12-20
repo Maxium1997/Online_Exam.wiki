@@ -10,7 +10,7 @@
 * reg_id：使用者id `Char、unique`
 * name：使用者姓名 `Char`
 * gender：使用者性別 `PositiveSmallInteger`
-* priviledge：使用者權限 `PositiveSmallInteger`
+* privilege：使用者權限 `PositiveSmallInteger`
 * created_time：建立時間 `Datetime`
 * update_time：更新時間 `Datetime`
 
@@ -35,11 +35,11 @@
 * update_time：考卷編輯後最新時間 `Datetime`
 * valid：考卷是否能用 `Boolean, default=False`
 
-## alcpt_exam（考試）
-* name：考試名稱 `Char`
-* exam_type：考試類型 `PositiveSmallInteger, default=2`
+## alcpt_exam（測驗）
+* name：測驗名稱 `Char`
+* exam_type：測驗類型 `PositiveSmallInteger, default=2`
 * testpaper：試卷 `FK(TestPaper)`
-* group：考試使用團體 `FK(Group)`
+* group：測驗使用團體 `FK(Group)`
 * use_freq：使用次數 `Integer, default=0`
 * modified_times：修改次數 `Integer, default=0`
 * start_time：考試開始時間 `Datetime`
@@ -61,8 +61,8 @@
 * update_time：修改時間 `Datetime`
 * last_updated_by：誰最後修改 `FK(User)`
 * is_valid：問題是否審核通過 `Boolean, default=False
-* used_to：問題使用在哪些考卷 `ManyToManyField(TestPaper)`
-* faulted_reason：問題的錯誤原因 `Boolean, default=False
+* used_to：問題使用在哪些考卷 `M2M(TestPaper)`
+* faulted_reason：問題的錯誤原因 `Char, default=""`
 * state：題目狀態 `SmallInteger, default=0`
 > 0：暫存<br>
 > 1：審核通過<br>
@@ -88,9 +88,9 @@
 * question：此答案是哪一題的答案 `FK(Question)`
 * selected：受測者選的答案 `SmallIntegerField`
 
-## alcpt_optionlist（選項的順序）
-* answer：此題的答案是 `FK(Answer)`
-* question：此順序是哪一題的答案 `FK(Question)`
+## alcpt_optionlist（選項順序）
+* answer：此選項順序的答案是 `FK(Answer)`
+* choice：此選項所對應的題目選項 `FK(Choice)`
 * added_time：此題的建立時間 `DateTime`
 
 ## alcpt_group（受測者名單）
