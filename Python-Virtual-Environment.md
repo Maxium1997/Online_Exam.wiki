@@ -23,7 +23,7 @@ When you see the hint sentence such like **'Successfully installed virtualenv-16
 
 ## Step 2: Build
 Next step, build yourself virtual environment. Build a directory `~$(macOS)`, `C:\>(Windows)` named **pyEnv**.
-Enter the command under this directory, and build a virtual environment named **django-1.11.17**.<br>
+Enter the command under this directory, and build a virtual environment named **'Django-1.11.17'**.<br>
 **(macOS)   pyEnv$ virtualenv Django-1.11.17**<br>
 **(Windows) C:\pyEnv> virtualenv Django-1.11.17**<br><br>
 
