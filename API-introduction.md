@@ -32,7 +32,9 @@
 
 ### 題庫操作員功能
 * `/operator`：顯示尚未審核題目 `tboperator_question_list`
-* `/operator/submit`：尚未審核題目交給題庫管理員 `question_submit`
+* `/operator/submit/(?P<question_id>)`：將尚未審核題目提交給題庫管理員 `question_submit`
+* `/operator/(?P<kind>(listening|reading))/question_create`：輸入聽力試題、閱讀試題 `question_create`
+* `/operator/(?P<question_id>)/edit`：將尚未審核題目提交給題庫管理員 `question_edit`
 
 ***
 
