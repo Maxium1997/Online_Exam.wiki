@@ -38,5 +38,8 @@
 
 ## 受測者功能
 ### 平時練習
-* `/testee`：受測者主頁，會顯示自我成績 `testee_exam_score`
-* `/tester/practice/(?P<practice_type>(listening|reading))`：受測者選擇練習閱讀或是聽力 `testee_practice_selected`
+* `/testee`：受測者主頁，會顯示自我成績 `testee_score_list`
+* `/testee/exam_list`：受測者顯示已的測驗及未完成的測驗 `tester_exam_list`
+* `/testee/(?P<answersheet_id>)/content`：受測者觀看已完成測驗的試卷內容（題目、選項、受測者選擇、正確答案）`view_answersheet_content`
+* `/testee/practice/(?P<kind>(listening|reading))`：受測者選擇練習閱讀或是聽力 `testee_practice_create`
+* `/testee/practice/(?P<exam_id>)`：受測者開始測驗 `testee_start_practice`
