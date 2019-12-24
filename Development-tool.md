@@ -7,6 +7,7 @@
 * mysql-connector-python`8.0.18`
 * mysqlclient`1.4.4`
 * PyMySQL`0.9.3`
+* xlrd `1.2.0`
 ## Version control
 * SourceTree
 * GitHub
