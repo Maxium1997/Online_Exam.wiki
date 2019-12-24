@@ -19,7 +19,12 @@
 ### 考試管理
 * `/exam`：考試列表 `exam_list`
 ### 考卷管理
-* `/exam/testpaper_list`：考卷列表 `testpaper_list`
+* `/exam/testpaper/list`：考卷列表 `testpaper_list`
+* `/exam/testpaper/create`：建立考卷 `testpaper_create`
+* `/exam/testpaper/<testpaper_id>/content`：考卷內容 `view_testpaper_content`
+* `/exam/testpaper/<testpaper_id>/edit`：編輯考卷 `testpaper_edit`
+* `/exam/testpaper/<testpaper_id>/<question_type>/auto_pick`：自動選題 `auto_pick`
+* `/exam/testpaper/<testpaper_id>/<question_type>/manual_pick`：人工選題 `manual_pick`
 ### 受測者群組管理
 * `/exam/testee_group`：受測者群組列表 `testee_group_list`
 
