@@ -1,6 +1,6 @@
 1. Import multiple questions at once
 1. Display multiple questions at once 
-1. Reviewing scores can sort
+1. Scores can be sorted to display
 1. layout of creating squadron and unit `complete`
 1. Show the role of the current user `complete`
 1. Show scores in statistical charts `complete`
