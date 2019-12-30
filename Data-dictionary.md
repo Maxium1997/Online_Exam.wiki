@@ -9,6 +9,8 @@
 ## alcpt_user（使用者）
 * reg_id：使用者id `Char、unique`
 * name：使用者姓名 `Char`
+* email：使用者信箱 `Email`
+* email_is_verified：信箱是否驗證 `Boolean`
 * gender：使用者性別 `PositiveSmallInteger`
 * privilege：使用者權限 `PositiveSmallInteger`
 * created_time：建立時間 `Datetime`
