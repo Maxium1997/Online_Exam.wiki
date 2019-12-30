@@ -119,10 +119,10 @@
 * reply：給發問者的回覆 `Text`
 * supplement_note：補充說明 `Text`
 * create_by：公告創建者 `FK(User)`
+* create_by：回報創建者 `FK(User)`
+* resolved_by：回報處理者 `FK(User)`
 * state：回報狀態 `SmallInteger, default=0`
 > 0：暫存<br>
 > 1：待處理<br>
 > 2：處理中<br>
 > 3：已解決<br>
-* create_by：回報創建者 `FK(User)`
-* resolved_by：回報處理者 `FK(User)`
