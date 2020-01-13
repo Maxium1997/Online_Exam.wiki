@@ -26,10 +26,6 @@
 ### 單位管理
 * `/user/unit_list`：單位列表 **_完成_** `unit_list`
 * `/user/unit_list/create`：新增單位 **_完成_** `unit_create`
-* `/user/unit_list/<department_id>/edit`：編輯科系 **_未完成_** `department_edit`
-* `/user/unit_list/<department_id>/delete`：刪除科系 **_未完成_** `department_delete`
-* `/user/unit_list/<squadron_name>/edit`：編輯中隊 **_未完成_** `squadron_edit`
-* `/user/unit_list/<squadron_name>/delete`：刪除中隊 **_未完成_** `squadron_delete`
 
 ### 考試公告管理
 * `/user/proclamation/create`：新增公告 **_完成_** `proclamation_create`
@@ -47,7 +43,7 @@
 ## 考試管理員功能
 ### 考試管理
 * `/exam`：考試列表 **_完成_** `exam_list`
-* `/exam/create`：建立考試 **_未完成_** `exam_create`
+* `/exam/create`：建立考試 **_完成_** `exam_create`
 * `/exam/create/<exam_id>/edit`：編輯考試 **_未完成_** `exam_edit`
 * `/exam/create/<exam_id>/delete`：刪除考試 **_未完成_** `exam_delete`
 
@@ -95,7 +91,8 @@
 
 ## 受測者功能
 ### 檢閱成績
-* `/viewer`：成績頁面 **_未完成_** `exam_score_list`
+* `/viewer`：成績頁面 **_完成_** `exam_score_list`
+* `/viewer/<exam_id>/detail`：成績詳細頁面 **_未完成_** `exam_score_detail`
 
 ### 平時練習
 * `/testee`：成績紀錄 **_完成_** `testee_score_list`
