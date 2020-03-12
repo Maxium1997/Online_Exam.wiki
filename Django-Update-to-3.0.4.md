@@ -63,15 +63,16 @@ Windows的Django更新問題 : <br>
 (ps:右方的詳細選用元件共21項，只要以上三個就好，全選安裝需21.57G，非常浪費空間，這三項只要2.5G)
 安裝完重開機能解決第三個錯誤。<br>
 接著到自己的安裝檔找base.py檔，我的在<br>
-C:\Users\信綸\AppData\Local\Programs\Python\Python37\Lib\sitepackages\django\db\backends\mysql目錄下(僅供參考，看個人安裝python時選哪裡有所不同)，<br>
+C:\Users\信綸\AppData\Local\Programs\Python\Python37\Lib\sitepackages\django\db\backends\mysql<br>
+目錄下(僅供參考，看個人安裝python時選哪裡有所不同)，<br>
 接著打開它，後面的步驟和Mac很像，35到37行為:<br>
 version = Database.version_info<br>
 if version < (1, 3, 13):<br>
-    raise ImproperlyConfigured('mysqlclient 1.3.13 or newer is required; you have %s.' % Database.__version__)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;raise ImproperlyConfigured('mysqlclient 1.3.13 or newer is required; you have %s.' % Database.__version__)<br>
 將後兩行註解掉，變成:<br>
 version = Database.version_info<br>
 #if version < (1, 3, 13):<br>
-    #raise ImproperlyConfigured('mysqlclient 1.3.13 or newer is required; you have %s.' % Database.__version__)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;#raise ImproperlyConfigured('mysqlclient 1.3.13 or newer is required; you have %s.' % Database.__version__)<br>
 再看看pip list有沒有少東西，<br>
 (和requirements.txt比較，有少的話在online_exam目錄下執行pip install -r requirements.txt)<br>
 如果沒少，執行py manage.py runserver 8000就正常了
