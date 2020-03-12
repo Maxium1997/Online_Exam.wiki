@@ -50,7 +50,8 @@ Now, it will seen like this.<br>
 Finished the modified, you can try to run server.<br>
 `$ python manage.py runserver`
 
-Windows的Django更新問題 : <br>
+# Windows的Django更新問題 : 
+django1.11.17更新為django3.0.4<br>
 一開始於cmd用pip install django==3.0.4<br>
 會成功安裝，但是runserver會有以下三種錯誤:<br>
 1.因為版本不同而有的path error<br>
