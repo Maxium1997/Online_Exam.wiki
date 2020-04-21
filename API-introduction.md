@@ -93,63 +93,67 @@
 ***
 
 ## 考試管理員功能
-### 考試管理
-* `/exam`：考試列表 **_完成_** `exam_list`
-* `/exam/create`：建立考試 **_完成_** `exam_create`
-* `/exam/create/<exam_id>/edit`：編輯考試 **_未完成_** `exam_edit`
-* `/exam/create/<exam_id>/delete`：刪除考試 **_未完成_** `exam_delete`
+### 測驗管理
+* `/exam/list`：測驗列表 `exam_list`
+* `/exam/create`：建立測驗 `exam_create`
+* `/exam/create/<exam_id>/content`：測驗詳細資訊 `exam_content`
+* `/exam/create/<exam_id>/edit`：編輯測驗 `exam_edit`
+* `/exam/create/<exam_id>/delete`：刪除測驗 `exam_delete`
 
 ### 考卷管理
-* `/exam/testpaper/list`：考卷列表 **_完成_** `testpaper_list`
-* `/exam/testpaper/create`：新增考卷 **_完成_** `testpaper_create`
-* `/exam/testpaper/<testpaper_id>/content`：檢視考卷 **_完成_** `view_testpaper_content`
-* `/exam/testpaper/<testpaper_id>/edit`：編輯考卷 **_完成_** `testpaper_edit`
-* `/exam/testpaper/<testpaper_id>/delete`：刪除考卷 **_完成_** `testpaper_delete`
-* `/exam/testpaper/<testpaper_id>/<question_type>/auto_pick`：考卷自動選題 **_完成_** `auto_pick`
-* `/exam/testpaper/<testpaper_id>/<question_type>/manual_pick`：考卷手動選題 **_完成_** `manual_pick`
+* `/testpaper/list`：考卷列表 `testpaper_list`
+* `/testpaper/create`：新增考卷 `testpaper_create`
+* `/testpaper/<testpaper_id>/content`：檢視考卷 `view_testpaper_content`
+* `/testpaper/<testpaper_id>/edit`：編輯考卷 `testpaper_edit`
+* `/testpaper/<testpaper_id>/delete`：刪除考卷 `testpaper_delete`
+* `/testpaper/<testpaper_id>/<question_type>/auto_pick`：考卷自動選題 `auto_pick`
+* `/testpaper/<testpaper_id>/<question_type>/manual_pick`：考卷手動選題 `manual_pick`
 
 ### 受測者群組管理
-* `/exam/testee_group`：受測者群組列表 **_完成_** `testee_group_list`
-* `/exam/testee_group/create`：建立受測者群組 **_完成_** `testee_group_create`
-* `/exam/group/<group_id>/edit`：編輯受測者群組 **_完成_** `testee_group_edit`
+* `/testee_group/list`：受測者群組列表 `testee_group_list`
+* `/testee_group/create`：建立受測者群組 `testee_group_create`
+* `/group/<group_id>/edit`：編輯受測者群組 `testee_group_edit`
+* `/group/<group_id>/delete`：刪除受測者群組 `testee_group_delete`
+* `/group/<group_id>/content`：受測者群組成員 `testee_group_member_list`
 
 ***
 
-### 題庫管理員功能
-* `/question`：題庫管理員的題目列表 **_完成_** `tbmanager_question_list`
-* `/question/review`：審核題目列表 **_完成_** `question_review`
-* `/question/<question_id>/pass`：試題審核通過 **_完成_** `question_pass`
-* `/question/<question_id>/reject`：試題退回 **_完成_** `question_reject`
-* `/question/<question_id>/edit`：編輯試題 **_完成_** `question_edit`
+## 題庫管理員功能
+* `/question`：題庫管理員的題目列表 `tbmanager_question_list`
+* `/question/review`：審核題目列表 `question_review`
+* `/question/<question_id>/pass`：試題審核通過 `question_pass`
+* `/question/<question_id>/reject`：試題退回 `question_reject`
+* `/question/<question_id>/edit`：編輯試題 `question_edit`
 
 ***
 
-### 題庫操作員功能
-* `/operator`：題員操作員的題目列表 **_完成_** `tboperator_question_list`
-* `/operator/submit/<question_id>`：送審題目 **_完成_** `question_submit`
-* `/operator/<question_id>/edit`：編輯題目 **_完成_** `operator_edit`
-* `/operator/<question_id>/delete`：刪除題目 **_完成_** `question_delete`
+## 題庫操作員功能
+* `/operator`：題員操作員的題目列表 `tboperator_question_list`
+* `/operator/question_multiCreate`：多重新增試題 `question_multiCreate`
+* `/operator/submit/<question_id>`：送審試題 `question_submit`
+* `/operator/<kind>(listening | reading)/question_create`：多重新增試題 `question_create`
+* `/operator/<question_id>/edit`：編輯試題 `operator_edit`
+* `/operator/<question_id>/delete`：刪除試題 `question_delete`
 
 ***
 
 ## 成績檢閱者功能
-* `/score`：所有考試的名稱及平均成績 **_未完成_** `all_exam_score_list`
-* `/score/pie$`：單一考試成績圓餅圖 **_未完成_** `score_pie` 
-* `/score/<exam_id>`：顯示該次考試所有人的成績 **_未完成_** `show_given_exam`
-* `/score/testee/<user_id>`：顯示該受測者的歷次成績 **_未完成_** `show_given_testee`
-* 可以以中隊、系別、年班查看成績
+* `/viewer/exam_score_list`：測驗成績列表 `exam_score_list`
+* `/viewer/<exam_id>/detail`：測驗詳細資訊 `exam_score_detail`
+* `/viewer/<exam_id>/detail/<reg_id>/info`：檢閱受測者測驗及練習狀況 `view_testee_info`
 
 ***
 
 ## 受測者功能
-### 檢閱成績
-* `/viewer`：成績頁面 **_完成_** `exam_score_list`
-* `/viewer/<exam_id>/detail`：成績詳細頁面 **_未完成_** `exam_score_detail`
+### 紀錄
+* `/testee`：成績紀錄 `testee_score_list`
+* `/testee/exam/list`：測驗及練習紀錄 `testee_exam_list`
 
-### 平時練習
-* `/testee`：成績紀錄 **_完成_** `testee_score_list`
-* `/testee/exam/list`：測驗紀錄 **_完成_** `testee_exam_list`
-* `/testee/exam/start/<exam_id>`：開始測驗 **_完成_** `testee_start_exam`
-* `/testee/exam/answering/<exam_id>/<answer_id>`：答題中 **_完成_** `testee_answering`
-* `/testee/answer_sheet/content/<answersheet_id>`：檢視答案卷內容 **_完成_** `view_answersheet_content`
-* `/testee/practice/<kind>(listening|reading)`：建立（聽力｜閱讀）練習 **_完成_** `testee_practice_create`
+### 練習
+* `/testee/exam/start/<exam_id>`：開始測驗/練習 `testee_start_exam`
+* `/testee/exam/answering/<exam_id>/<answer_id>`：答題中 `testee_answering`
+* `/testee/exam/<exam_id>/settle`：結束練習 `testee_settle_exam`
+
+* `/testee/practice/<kind>(listening|reading)/create`：建立（聽力｜閱讀）練習 `testee_practice_create`
+
+* `/testee/answer_sheet/content/<answersheet_id>`：檢視答案卷內容 `view_answersheet_content`
