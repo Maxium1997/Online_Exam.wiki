@@ -33,6 +33,7 @@ zipp `0.6.0` <br>
 `$ pip install -r requirements.txt`
 
 ## Version control
+* git
 * SourceTree
 * GitHub
 
