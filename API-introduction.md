@@ -45,38 +45,50 @@
 
 ***
 
-## 使用者系統(Registration)
-* `accounts/login`：登入 `login`
-* `accounts/logout`：登出 `logout`
-* `accounts/profile`：檢視個人資料 `profile`
-* `accounts/edit/<reg_id>`：編輯個人資料 `profile_edit`
-* `accounts/password/change`：更改密碼 `password_change`
-* `accounts/password/forget`：忘記密碼 `password_forget`
-* `accounts/password/reset`：重設密碼 `password_reset`
+##使用者通知中心
+* `/<action>(read | delete)`：已讀／刪除訊息 `proclamation_toggle`
+
+***
+
+## 電子信箱驗證
+* `/email_verification`：電子信箱驗證 `email_verification`
+> email verification must provide an email address from the page of email
+* `/email_verification_done`：電子信箱驗證 `verify_done`
+
+***
+
+## 使用者系統
+* `/accounts/login`：登入 `login`
+* `/accounts/logout`：登出 `logout`
+* `/accounts/profile`：檢視個人資料 `profile`
+* `/accounts/edit/<reg_id>`：編輯個人資料 `profile_edit`
+* `/accounts/password/change`：更改密碼 `password_change`
+* `/accounts/password/forget`：忘記密碼 `password_forget`
+* `/accounts/password/reset`：重設密碼 `password_reset`
+* `/accounts/email`：電子信箱頁面 `email`
 
 ***
 
 ## 系統管理員功能
+
 ### 使用者管理
-* `/user`：使用者列表 **_完成_** `user_list`
-* `/user/create`：建立使用者（單一） **_完成_** `user_create`
-* `/user/multiCreate`：建立使用者（多重） **_完成_** `user_multiCreate`
-* `/user/<reg_id>/edit`：編輯使用者 **_未完成_** `user_edit`
+* `/user`：使用者列表 `user_list`
+* `/user/create`：建立使用者（單一） `user_create`
+* `/user/multiCreate`：建立使用者（多重） `user_multiCreate`
+* `/user/<reg_id>/edit`：編輯使用者 `user_edit`
+* `/view_profile/<red_id>`：檢閱使用者個人資料 `view_profile`
 
 ### 單位管理
-* `/user/unit_list`：單位列表 **_完成_** `unit_list`
-* `/user/unit_list/create`：新增單位 **_完成_** `unit_create`
+* `/unit/list`：單位列表 `unit_list`
+* `/unit/create`：新增單位 `unit_create`
+* `/unit/<unit_kind>(squadron | department)/<unit_name>`：單位成員列表 `unit_create`
+* `/unit/<unit_kind>(squadron | department)/<unit_name>/edit`：單位編輯 `unit_edit`
 
-### 考試公告管理
-* `/user/proclamation/create`：新增公告 **_完成_** `proclamation_create`
-* `/user/proclamation/<proclamation_id>/detail`：顯示公告內容 **_完成_** `proclamation_detail`
-* `/user/proclamation/<proclamation_id>/edit`：編輯公告 **_完成_** `proclamation_edit`
-* `/user/proclamation/<proclamation_id>/delete`：刪除公告 **_完成_** `proclamation_delete`
-
-### 回報管理
-* `/user/report_category/list`：回報類別列表 **_完成_** `report_category_list`
-* `/user/report_category/create`：新增回報類別 **_完成_** `report_category_create`
-* `/user/report_category/detail/<category_id>`：回報類別之所有回報 **_完成_** `report_category_detail`
+### 問題類別管理
+* `report_category/list`：問題類別列表 `report_category_list`
+* `report_category/create`：新增問題類別 `report_category_create`
+* `report_category/detail/<category_id>`：問題類別中所有回報 `report_category_detail`
+* `report_category/<categroy_id>/edit`：問題類別編輯 `report_category_edit`
 
 ***
 
