@@ -153,7 +153,5 @@
 * `/testee/exam/start/<exam_id>`：開始測驗/練習 `testee_start_exam`
 * `/testee/exam/answering/<exam_id>/<answer_id>`：答題中 `testee_answering`
 * `/testee/exam/<exam_id>/settle`：結束練習 `testee_settle_exam`
-
 * `/testee/practice/<kind>(listening|reading)/create`：建立（聽力｜閱讀）練習 `testee_practice_create`
-
 * `/testee/answer_sheet/content/<answersheet_id>`：檢視答案卷內容 `view_answersheet_content`
