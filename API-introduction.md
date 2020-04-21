@@ -1,18 +1,37 @@
 ## 主頁面
-* `/^$/`：主頁面 **`home`**
-* `/^report/`：問題回報 **`report`**
-* `/^email_verification/`：Email驗證 **`email_verification`**
+* `/`：關於本系統 `about`
+* `/download_system_pdf`：下載本系統相關簡報 `download_system_pdf`
+* `/download_OM_pdf`：下載本系統操作手冊 `download_OM_pdf`
+
+### 本系統權限介紹（未完成）
+* `/about/SystemManager`：關於系統管理員 `about_SystemManager`
+* `/about/TestManager`：關於考試管理員 `about_TestManager`
+* `/about/TBManager`：關於題庫管理員 `about_TBManager`
+* `/about/TBOperator`：關於題目操作員 `about_TBOperator`
+* `/about/Viewer`：關於成績檢閱者 `about_Viewer`
+* `/about/Testee`：關於受測者 `about_Testee`
+
+### 本系統操作手冊
+* `/operation_manual/System`：關於系統操作手冊 `OM_System`
+* `/operation_manual/Report`：關於回報系統操作手冊 `OM_Report`
+* `/operation_manual/User`：關於使用者操作手冊 `OM_User`
+* `/operation_manual/SystemManager`：關於系統管理員操作手冊 `OM_SystemManager`
+* `/operation_manual/TestManager`：關於考試管理員操作手冊 `OM_TestManager`
+* `/operation_manual/TBManager`：關於題庫管理員操作手冊 `OM_TBManager`
+* `/operation_manual/TBOperator`：關於題目操作員操作手冊 `OM_TBOperator`
+* `/operation_manual/Viewer`：關於成績檢閱者操作手冊 `OM_Viewer`
+* `/operation_manual/Testee`：關於受測者操作手冊 `OM_Testee`
 
 ***
 
 ## 使用者系統(Registration)
-* `accounts/login`：登入 **_完成_** `login`
-* `accounts/logout`：登出 **_完成_** `logout`
-* `accounts/profile`：檢視個人資料 **_完成_** `profile`
-* `accounts/edit/<reg_id>`：編輯個人資料 **_完成_** `profile_edit`
-* `accounts/password/change`：更改密碼 **_完成_** `password_change`
-* `accounts/password/forget`：忘記密碼 **_完成_** `password_forget`
-* `accounts/password/reset`：重設密碼 **_完成_** `password_reset`
+* `accounts/login`：登入 `login`
+* `accounts/logout`：登出 `logout`
+* `accounts/profile`：檢視個人資料 `profile`
+* `accounts/edit/<reg_id>`：編輯個人資料 `profile_edit`
+* `accounts/password/change`：更改密碼 `password_change`
+* `accounts/password/forget`：忘記密碼 `password_forget`
+* `accounts/password/reset`：重設密碼 `password_reset`
 
 ***
 
