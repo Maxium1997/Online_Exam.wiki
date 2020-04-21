@@ -12,15 +12,36 @@
 * `/about/Testee`：關於受測者 `about_Testee`
 
 ### 本系統操作手冊
-* `/operation_manual/System`：關於系統操作手冊 `OM_System`
-* `/operation_manual/Report`：關於回報系統操作手冊 `OM_Report`
-* `/operation_manual/User`：關於使用者操作手冊 `OM_User`
-* `/operation_manual/SystemManager`：關於系統管理員操作手冊 `OM_SystemManager`
-* `/operation_manual/TestManager`：關於考試管理員操作手冊 `OM_TestManager`
-* `/operation_manual/TBManager`：關於題庫管理員操作手冊 `OM_TBManager`
-* `/operation_manual/TBOperator`：關於題目操作員操作手冊 `OM_TBOperator`
-* `/operation_manual/Viewer`：關於成績檢閱者操作手冊 `OM_Viewer`
-* `/operation_manual/Testee`：關於受測者操作手冊 `OM_Testee`
+* `/operation_manual/System`：系統操作手冊 `OM_System`
+* `/operation_manual/Report`：回報系統操作手冊 `OM_Report`
+* `/operation_manual/User`：使用者操作手冊 `OM_User`
+* `/operation_manual/SystemManager`：系統管理員操作手冊 `OM_SystemManager`
+* `/operation_manual/TestManager`：考試管理員操作手冊 `OM_TestManager`
+* `/operation_manual/TBManager`：題庫管理員操作手冊 `OM_TBManager`
+* `/operation_manual/TBOperator`：題目操作員操作手冊 `OM_TBOperator`
+* `/operation_manual/Viewer`：成績檢閱者操作手冊 `OM_Viewer`
+* `/operation_manual/Testee`：受測者操作手冊 `OM_Testee`
+
+***
+
+## 問題回報系統
+* `/report`：問題回報 `report`
+* `/report/<question_id>`：問題回報（試題） `report_question`
+* `/report/list`：問題回報列表（使用者） `report_list`
+* `/report/<report_id>/detail`：問題回報詳細資訊 `report_detail`
+* `/report/<report_id>/view`：檢閱問題回報詳細資訊 `view_report_detail`
+* `/report/list/<responsibility>(SystemManager | TestManager | TBManager)`：使用者問題回報列表 `responsible_report_list`
+* `/report/reply/<report_id>`：問題回報回覆 `report_reply`
+* `/report/<report_id>/done`：問題回報完成處理 `report_done`
+
+***
+
+## 公告系統
+* `/proclamation`：公告頁面 `Homepage`
+* `/proclamation/create`：建立公告 `proclamation_create`
+* `/<proclamation_id>/detail`：公告詳細資訊 `proclamation_detail`
+* `/<proclamation_id>/edit`：編輯公告 `proclamation_edit`
+* `/<proclamation_id>/delete`：刪除公告 `proclamation_delete`
 
 ***
 
